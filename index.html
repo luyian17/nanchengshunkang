@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="南城顺康再生资源回收站 — 专业再生资源回收、加工与销售，上门回收、免费估价、环保拆解一站式服务。" />
+  <title>南城顺康再生资源回收站 | 绿色循环 · 资源再生</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- 加载动画 -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <div class="loader-leaf"></div>
+      <span>顺康再生资源</span>
+    </div>
+  </div>
+
+  <!-- 导航 -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-icon">♻</span>
+        <span class="logo-text">顺康再生资源</span>
+      </a>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#home" class="nav-link active">首页</a></li>
+        <li><a href="#about" class="nav-link">关于我们</a></li>
+        <li><a href="#services" class="nav-link">服务项目</a></li>
+        <li><a href="#philosophy" class="nav-link">行业理念</a></li>
+        <li><a href="#gallery" class="nav-link">实景展示</a></li>
+        <li><a href="#contact" class="nav-link nav-cta">联系我们</a></li>
+      </ul>
+      <button class="nav-toggle" id="nav-toggle" aria-label="打开菜单">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="hero-bg">
+        <img src="https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?w=1920&q=80" alt="再生资源回收背景" />
+        <div class="hero-overlay"></div>
+      </div>
+      <div class="hero-particles" id="particles"></div>
+      <div class="hero-content container">
+        <p class="hero-tag reveal">绿色低碳 · 循环利用 · 守护地球</p>
+        <h1 class="hero-title reveal">
+          <span class="title-line">南城顺康</span>
+          <span class="title-line accent">再生资源回收站</span>
+        </h1>
+        <p class="hero-desc reveal">
+          专注工业及生活废旧物资的循环利用，提供上门回收、免费估价、专业拆解、环保处理等一站式服务，践行绿色低碳发展理念。
+        </p>
+        <div class="hero-actions reveal">
+          <a href="#contact" class="btn btn-primary">立即咨询</a>
+          <a href="#services" class="btn btn-outline">了解服务</a>
+        </div>
+        <div class="hero-stats reveal">
+          <div class="hero-stat">
+            <span class="stat-num" data-target="14">0</span><span class="stat-suffix">年</span>
+            <span class="stat-label">扎根经营</span>
+          </div>
+          <div class="hero-stat">
+            <span class="stat-num" data-target="10">0</span><span class="stat-suffix">万+</span>
+            <span class="stat-label">服务客户</span>
+          </div>
+          <div class="hero-stat">
+            <span class="stat-num" data-target="12">0</span><span class="stat-suffix">+</span>
+            <span class="stat-label">回收品类</span>
+          </div>
+        </div>
+      </div>
+      <a href="#about" class="hero-scroll" aria-label="向下滚动">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- 关于我们 -->
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">关于我们</span>
+          <h2 class="section-title">顺康再生资源 · 值得信赖的循环伙伴</h2>
+          <p class="section-desc">顺康再生资源是国内多家同名再生资源回收企业的统称，核心业务均为再生资源回收、加工与销售。</p>
+        </div>
+        <div class="about-grid">
+          <div class="about-image reveal-left">
+            <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=800&q=80" alt="废旧金属分类回收" />
+            <div class="about-badge">
+              <span class="badge-num" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="32" height="32" fill="currentColor"><path d="M12 4V1L8 5l4 4V6c3.31 0 6 2.69 6 6 0 1.01-.25 1.97-.7 2.8l1.46 1.46C19.54 13.04 20 11.57 20 10c0-4.42-3.58-8-8-8zm0 14c-3.31 0-6-2.69-6-6 0-1.01.25-1.97.7-2.8L5.24 7.74C4.46 8.96 4 10.43 4 12c0 4.42 3.58 8 8 8v3l4-4-4-4v3z"/></svg>
+              </span>
+              <span class="badge-text">减量化 · 再利用 · 资源化</span>
+            </div>
+          </div>
+          <div class="about-content reveal-right">
+            <h3>扎根东莞南城，服务珠三角</h3>
+            <p>
+              <strong>南城顺康再生资源回收站</strong>坐落于广东省东莞市南城，深耕再生资源回收领域，专注于废钢铁、废有色金属、废塑料、废纸、废橡胶、废玻璃及电子废弃物等工业及生活废旧物资的回收与再利用。
+            </p>
+            <p>
+              我们秉承"变废为宝、物尽其用"的经营理念，建立规范化回收流程，配备专业拆解设备，确保废弃物得到安全、环保、高效的处理，为区域循环经济发展贡献力量。
+            </p>
+            <ul class="about-features">
+              <li>
+                <span class="feature-icon">🏭</span>
+                <div>
+                  <strong>工业废料回收</strong>
+                  <p>工厂边角料、机床废铁、生产余料专业回收</p>
+                </div>
+              </li>
+              <li>
+                <span class="feature-icon">🏠</span>
+                <div>
+                  <strong>生活物资回收</strong>
+                  <p>家电、家具、纸类、塑料等上门回收</p>
+                </div>
+              </li>
+              <li>
+                <span class="feature-icon">🌿</span>
+                <div>
+                  <strong>环保合规处理</strong>
+                  <p>严格遵循环保法规，达标排放、可追溯管理</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 服务项目 -->
+    <section class="section services" id="services">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">服务项目</span>
+          <h2 class="section-title">一站式再生资源服务</h2>
+          <p class="section-desc">从回收到加工销售，全流程专业服务，让您省心省力。</p>
+        </div>
+        <div class="services-grid">
+          <article class="service-card reveal" style="--delay: 0.1s">
+            <div class="service-icon">
+              <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=400&q=80" alt="上门回收" />
+            </div>
+            <div class="service-body">
+              <h3>上门回收</h3>
+              <p>覆盖东莞及周边区域，专业团队免费上门，大型设备可安排车辆吊装运输，省时省力。</p>
+              <ul>
+                <li>预约灵活，响应迅速</li>
+                <li>大型工业废料专车清运</li>
+              </ul>
+            </div>
+          </article>
+          <article class="service-card reveal" style="--delay: 0.2s">
+            <div class="service-icon">
+              <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=400&q=80" alt="免费估价" />
+            </div>
+            <div class="service-body">
+              <h3>免费估价</h3>
+              <p>根据市场行情与物资成色，提供透明、公正的现场估价，价格公道，当场结算。</p>
+              <ul>
+                <li>实时参考金属期货行情</li>
+                <li>量大从优，长期合作享专属价</li>
+              </ul>
+            </div>
+          </article>
+          <article class="service-card reveal" style="--delay: 0.3s">
+            <div class="service-icon">
+              <img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?w=400&q=80" alt="专业拆解" />
+            </div>
+            <div class="service-body">
+              <h3>专业拆解</h3>
+              <p>配备专业拆解工具与场地，对报废设备、电子电器、机械设备进行规范化拆解分类。</p>
+              <ul>
+                <li>分类精细，提高资源利用率</li>
+                <li>危险废弃物合规转移处置</li>
+              </ul>
+            </div>
+          </article>
+          <article class="service-card reveal" style="--delay: 0.4s">
+            <div class="service-icon">
+              <img src="https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?w=400&q=80" alt="环保处理" />
+            </div>
+            <div class="service-body">
+              <h3>环保处理</h3>
+              <p>严格遵循国家环保标准，废弃物精细管理、有效回收、高效利用，确保绿色无害化处理。</p>
+              <ul>
+                <li>全流程信息化追溯</li>
+                <li>助力企业完成碳减排目标</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 行业理念 -->
+    <section class="section philosophy" id="philosophy">
+      <div class="philosophy-bg">
+        <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?w=1920&q=80" alt="绿色发展背景" />
+        <div class="philosophy-overlay"></div>
+      </div>
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag light">行业理念</span>
+          <h2 class="section-title light">循环经济 · 绿色发展</h2>
+          <p class="section-desc light">响应国家"双碳"战略，践行循环经济理念，共建美丽中国。</p>
+        </div>
+        <div class="philosophy-grid">
+          <div class="philosophy-card reveal" style="--delay: 0.1s">
+            <div class="ph-icon">1</div>
+            <h3>减量化 Reduce</h3>
+            <p>从源头减少废弃物产生，推广清洁生产，提高资源利用效率，避免不必要的资源浪费。</p>
+          </div>
+          <div class="philosophy-card reveal" style="--delay: 0.2s">
+            <div class="ph-icon">2</div>
+            <h3>再利用 Reuse</h3>
+            <p>延长产品使用寿命，促进二手商品流通，让可用物资发挥最大价值，减少新品制造压力。</p>
+          </div>
+          <div class="philosophy-card reveal" style="--delay: 0.3s">
+            <div class="ph-icon">3</div>
+            <h3>资源化 Recycle</h3>
+            <p>将废弃物转化为可再生原料，打通资源循环利用链条，实现"变废为宝"的循环经济闭环。</p>
+          </div>
+        </div>
+        <div class="philosophy-quote reveal">
+          <blockquote>
+            "坚持循环利用、变废为宝，着力畅通资源循环利用链条，推动国民经济循环质量和水平持续提升，为高质量发展厚植绿色低碳根基。"
+          </blockquote>
+          <cite>— 国家循环经济产业发展导向</cite>
+        </div>
+        <div class="philosophy-stats">
+          <div class="ph-stat reveal" style="--delay: 0.1s">
+            <span class="ph-stat-num" data-target="14">0</span><span class="ph-stat-unit">年</span>
+            <p>扎根东莞南城经营</p>
+          </div>
+          <div class="ph-stat reveal" style="--delay: 0.2s">
+            <span class="ph-stat-num" data-target="10">0</span><span class="ph-stat-unit">万+</span>
+            <p>累计服务客户</p>
+          </div>
+          <div class="ph-stat reveal" style="--delay: 0.3s">
+            <span class="ph-stat-num" data-target="800">0</span><span class="ph-stat-unit">吨+</span>
+            <p>年均回收处理量</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 回收流程 -->
+    <section class="section process" id="process">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">服务流程</span>
+          <h2 class="section-title">四步完成 · 轻松回收</h2>
+        </div>
+        <div class="process-timeline">
+          <div class="process-step reveal" style="--delay: 0.1s">
+            <div class="step-num">01</div>
+            <h3>电话咨询</h3>
+            <p>致电或微信联系，说明回收物资类型与大致数量</p>
+          </div>
+          <div class="process-step reveal" style="--delay: 0.2s">
+            <div class="step-num">02</div>
+            <h3>上门估价</h3>
+            <p>专业人员免费上门查看，现场透明报价</p>
+          </div>
+          <div class="process-step reveal" style="--delay: 0.3s">
+            <div class="step-num">03</div>
+            <h3>清运拆解</h3>
+            <p>确认价格后安排车辆清运，大型物资专业拆解</p>
+          </div>
+          <div class="process-step reveal" style="--delay: 0.4s">
+            <div class="step-num">04</div>
+            <h3>结算加工</h3>
+            <p>当场或按约定结算，物资进入规范加工销售链条</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 实景展示 -->
+    <section class="section gallery" id="gallery">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">实景展示</span>
+          <h2 class="section-title">回收现场 · 规范运营</h2>
+        </div>
+        <div class="gallery-slider reveal">
+          <button class="gallery-btn gallery-prev" aria-label="上一张">‹</button>
+          <div class="gallery-track-wrapper">
+            <div class="gallery-track" id="gallery-track">
+              <div class="gallery-slide active">
+                <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=900&q=80" alt="废金属分拣场地" />
+                <div class="gallery-caption">废金属分类分拣场地</div>
+              </div>
+              <div class="gallery-slide">
+                <img src="https://images.unsplash.com/photo-1565793298595-6a879b1d9492?w=900&q=80" alt="回收运输车辆" />
+                <div class="gallery-caption">专业回收运输车辆</div>
+              </div>
+              <div class="gallery-slide">
+                <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=900&q=80" alt="设备拆解作业" />
+                <div class="gallery-caption">机械设备规范拆解</div>
+              </div>
+              <div class="gallery-slide">
+                <img src="https://images.unsplash.com/photo-1497435334941-8c899ee9e8e9?w=900&q=80" alt="绿色环保理念" />
+                <div class="gallery-caption">践行绿色低碳发展理念</div>
+              </div>
+              <div class="gallery-slide">
+                <img src="https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?w=900&q=80" alt="再生资源加工" />
+                <div class="gallery-caption">再生资源加工与销售</div>
+              </div>
+            </div>
+          </div>
+          <button class="gallery-btn gallery-next" aria-label="下一张">›</button>
+        </div>
+        <div class="gallery-dots" id="gallery-dots"></div>
+        <div class="gallery-grid reveal">
+          <div class="gallery-item"><img src="https://images.unsplash.com/photo-1615874959474-d609969a20ed?w=500&q=80" alt="废纸回收" /><span>废纸回收</span></div>
+          <div class="gallery-item"><img src="https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=500&q=80" alt="废塑料回收" /><span>废塑料回收</span></div>
+          <div class="gallery-item"><img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500&q=80" alt="电子废弃物" /><span>电子废弃物</span></div>
+          <div class="gallery-item"><img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=500&q=80" alt="废铜铝回收" /><span>废铜铝回收</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 联系我们 -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">联系我们</span>
+          <h2 class="section-title">欢迎来电咨询 · 免费上门估价</h2>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-info reveal-left">
+            <div class="contact-card">
+              <div class="contact-item">
+                <span class="contact-icon">📍</span>
+                <div>
+                  <h4>公司地址</h4>
+                  <p>广东省东莞市南城顺康再生资源回收站</p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <span class="contact-icon">👤</span>
+                <div>
+                  <h4>联系人</h4>
+                  <p>梁康水</p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <span class="contact-icon">📞</span>
+                <div>
+                  <h4>联系电话</h4>
+                  <p><a href="tel:15322934633">153-2293-4633</a></p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <span class="contact-icon">🕐</span>
+                <div>
+                  <h4>营业时间</h4>
+                  <p>周一至周日 8:00 — 20:00</p>
+                </div>
+              </div>
+            </div>
+            <div class="contact-recycle-types">
+              <h4>主要回收品类</h4>
+              <div class="recycle-tags">
+                <span>废钢铁</span><span>废铜</span><span>废铝</span><span>废不锈钢</span>
+                <span>废纸</span><span>废塑料</span><span>废橡胶</span><span>废玻璃</span>
+                <span>电子电器</span><span>报废设备</span><span>机床边角料</span><span>工厂清仓</span>
+              </div>
+            </div>
+          </div>
+          <div class="contact-map reveal-right">
+            <iframe
+              title="南城顺康再生资源回收站位置"
+              src="https://www.openstreetmap.org/export/embed.html?bbox=113.73%2C22.99%2C113.78%2C23.03&layer=mapnik&marker=23.01%2C113.755"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+            <p class="map-note">📍 广东省东莞市南城区</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 页脚 -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="logo-icon">♻</span>
+          <span>南城顺康再生资源回收站</span>
+        </div>
+        <p class="footer-slogan">变废为宝 · 循环利用 · 绿色发展</p>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 南城顺康再生资源回收站 版权所有</p>
+        <p>联系人：梁康水 | 地址：广东省东莞市南城</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 回到顶部 -->
+  <button class="back-top" id="back-top" aria-label="回到顶部">↑</button>
+
+  <!-- 浮动联系栏 -->
+  <div class="float-contact">
+    <a href="tel:15322934633" class="float-btn" title="拨打电话">
+      <span>📞</span>
+      <small>电话咨询</small>
+    </a>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
